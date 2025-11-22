@@ -3,22 +3,22 @@
 ## I'm a Full Stack Developer and an engineering student with a passion for technology. 
 I'm constantly exploring new frontiers in the world of technology and growing my skills to stay up to date with the latest trends.
 
-- 🔭 I'm currently working on improving my skills in ReactJs and NodeJs.
+- 🔭 I'm currently working on improving my skills in Gen AI and Python.
 - 👯 I'm looking to collaborate on MERN stack projects to gain practical experience and contribute to open source projects.
 - 💬 Ask me about Web dev related Stuff
 - ⚡ Fun fact: I like ![VS Code](https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
 
 ## Skills and Expertise
 - Proficient in HTML, CSS, JavaScript
-- Experienced in ReactJs, NodeJs
-- Familiar with MERN stack development
+- Experienced in Java, Python, Postgresql
+- Familiar with Fastapi and Spting Boot stack development
 - Strong problem-solving skills and attention to detail
 
 ## Connect with me
-Feel free to connect with me on [LinkedIn](linkedin.com/in/hemant14050) or email me at hemant14050@gmail.com. I'm always open to discussing new opportunities and networking with like-minded individuals. <br/>
- [![Linkedin Badge](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hemant14050/) 
- [![Twitter Badge](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/hemant14050)
- [![Gmail Badge](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&link=mailto:hemant14050@gmail.com)](mailto:hemant14050@gmail.com)
+Feel free to connect with me on [LinkedIn](linkedin.com/in/chetan-shivade-b84aa7221/) or email me at chetanshivade34@gmail.com. I'm always open to discussing new opportunities and networking with like-minded individuals. <br/>
+ [![Linkedin Badge](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](linkedin.com/in/chetan-shivade-b84aa7221/) 
+ [![Twitter Badge](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/chetan_shivade5)
+ [![Gmail Badge](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&link=mailto:hemant14050@gmail.com)](mailto:chetanshivade34@gmail.com)
 
 ## Languages and Tools
 <p align="left"> 
@@ -39,8 +39,3 @@ Feel free to connect with me on [LinkedIn](linkedin.com/in/hemant14050) or email
 <a href="https://code.visualstudio.com" target="_blank" rel="noreferrer"> <img src="https://cdn.iconscout.com/icon/free/png-256/visual-studio-code-3251603-2724650.png?f=avif&w=128" alt="vscode" width="40" height="40"/> </a>
 </p>
 
-## Hacktoberfest 2023
-[![An image of @hemant14050's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/hemant14050)](https://holopin.io/@hemant14050)
-
-## Some Statistics About Me
-![Hemant's github stats](https://github-readme-stats-sigma-five.vercel.app/api?username=hemant14050&include_all_commits=true&count_private=true&show_owner=true&show_icons=true&theme=merko)<br>
