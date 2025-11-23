@@ -7,6 +7,7 @@ I'm constantly exploring new frontiers in the world of technology and growing my
 - 👯 I'm looking to collaborate on MERN stack projects to gain practical experience and contribute to open source projects.
 - 💬 Ask me about Web dev related Stuff
 - ⚡ Fun fact: I like ![VS Code](https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
+- 🔗 <a href="https://chetan-shivade.vercel.app/" target="_blank" rel="noreferrer"> My Portfolio </a>
 
 ## Skills and Expertise
 - Proficient in HTML, CSS, JavaScript
